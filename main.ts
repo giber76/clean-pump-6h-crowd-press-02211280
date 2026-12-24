@@ -38,12 +38,12 @@ const TIME_MIN = 0.9; // mark / cost needed to survive the time stop
 const FLOW_EXIT = 3; // sell volume multiple of buy volume that forces an exit
 const FLOW_MIN = 1.5; // SOL of sells needed for the flow exit
 const TP_MULT = 3; // bank part of the position here
-const TP_FRAC = 0.3;
+const TP_FRAC = 0.45;
 
 // --- pressing a proven runner ---
 const ADD_GAP = 3; // slots between slices
 const ADD_MIN = 1.2; // mark / cost needed before adding
-const ADD_FLOW = 1.5; // buy volume must be at least this multiple of sell volume
+const ADD_FLOW = 1.0; // buy volume must be at least this multiple of sell volume
 const ADD_NEAR_PEAK = 0.9; // price at least this fraction of the position's peak price
 const POS_CAP = 5.5; // SOL of total cost per position
 const ADD_MAX = 0.45; // SOL per slice
