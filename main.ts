@@ -18,7 +18,7 @@ import { runBot, type OrderInput } from './vendor/makefun-bot.ts';
 const SOL = 1_000_000_000;
 
 // --- probe entry ---
-const WINDOW = 120; // slots of flow history kept per coin
+const WINDOW = 60; // slots of flow history kept per coin
 const MAX_AGE = 3000; // probe only reasonably young coins
 const RQ_LO = 2; // real SOL reserve band for a probe
 const RQ_HI = 9;
@@ -47,7 +47,7 @@ const ADD_FLOW = 1.5; // buy volume must be at least this multiple of sell volum
 const ADD_NEAR_PEAK = 0.9; // price at least this fraction of the position's peak price
 const POS_CAP = 3; // SOL of total cost per position
 const ADD_MAX = 0.2; // SOL per slice
-const ADD_CASH_FRAC = 0.1;
+const ADD_CASH_FRAC = 0.2;
 const ADD_MAX_RQ = 82; // stop adding near graduation reserve
 const RESERVE = 3; // SOL of cash kept back
 
